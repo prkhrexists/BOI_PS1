@@ -1,0 +1,11 @@
+### **1. CUSTOMER ALERT**
+
+WARNING: This app is dangerous. It can secretly control your phone's accessibility features to steal information, create fake pop-up windows to trick you into entering your login details, and read the one-time codes sent to your phone. This app has a high fraud impact. **What to do:** Do not install or use this app. Delete it immediately if you have it. Never share your codes or login details. Contact us if you've already installed it.
+
+### **2. SOC TECHNICAL SUMMARY**
+
+**THREAT CLASSIFICATION:** CRITICAL. The app exhibits a high fraud impact score of 85. **TOP CONFIRMED CAPABILITIES:** 1. Accessibility Abuse (CONFIRMED, 100%): Uses BIND_ACCESSIBILITY_SERVICE to exploit all four categories (A, B, C, D). 2. Overlay Phishing (HIGH, 90%): Uses SYSTEM_ALERT_WINDOW to create deceptive pop-ups. **IMMEDIATE ACTIONS:** Block the app's hash, add to blocklist, and scan for the app on all customer devices. Update detection rules to flag BIND_ACCESSIBILITY_SERVICE usage.
+
+### **3. MANAGEMENT ONE-LINER**
+
+A critical, high-impact fraud application has been confirmed, posing an immediate threat to customer security and requiring urgent action to prevent financial loss.

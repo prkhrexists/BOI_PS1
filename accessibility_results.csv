@@ -1,0 +1,6 @@
+filename,Cat_A,Cat_B,Cat_C,Cat_D,Verdict
+malware_001.apk,1,1,0,0,SUSPECTED
+malware_002.apk,1,1,1,0,CONFIRMED
+malware_003.apk,1,0,1,1,CONFIRMED
+malware_004.apk,1,1,1,0,CONFIRMED
+malware_005.apk,1,1,1,1,CONFIRMED

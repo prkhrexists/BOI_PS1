@@ -1,0 +1,65 @@
+{
+  "fraud_impact_score": 85,
+  "capabilities": [
+    {
+      "capability": "OTP Interception",
+      "confidence": 80,
+      "status": "HIGH",
+      "evidence": "has_RECEIVE_SMS: 1, has_SEND_SMS: 1, has_SYSTEM_ALERT_WINDOW: 1"
+    },
+    {
+      "capability": "Silent UPI Approval",
+      "confidence": 70,
+      "status": "PROBABLE",
+      "evidence": "has_SEND_SMS: 1, has_SYSTEM_ALERT_WINDOW: 1, has_BIND_ACCESSIBILITY_SERVICE: 1"
+    },
+    {
+      "capability": "Overlay Phishing",
+      "confidence": 90,
+      "status": "HIGH",
+      "evidence": "has_SYSTEM_ALERT_WINDOW: 1, num_activities: 15, num_services: 5"
+    },
+    {
+      "capability": "Accessibility Abuse",
+      "confidence": 100,
+      "status": "CONFIRMED",
+      "evidence": "has_BIND_ACCESSIBILITY_SERVICE: 1, Cat_A:1, Cat_B:1, Cat_C:1, Cat_D:1, Verdict: CONFIRMED"
+    },
+    {
+      "capability": "Notification Hijacking",
+      "confidence": 70,
+      "status": "PROBABLE",
+      "evidence": "has_SYSTEM_ALERT_WINDOW: 1, has_BIND_ACCESSIBILITY_SERVICE: 1"
+    },
+    {
+      "capability": "Screen Capture",
+      "confidence": 80,
+      "status": "HIGH",
+      "evidence": "has_BIND_ACCESSIBILITY_SERVICE: 1, has_reflection_apis: 1"
+    },
+    {
+      "capability": "Keylogging",
+      "confidence": 85,
+      "status": "HIGH",
+      "evidence": "has_BIND_ACCESSIBILITY_SERVICE: 1, has_reflection_apis: 1, has_crypto_apis: 1"
+    },
+    {
+      "capability": "Contact Harvesting",
+      "confidence": 75,
+      "status": "PROBABLE",
+      "evidence": "has_READ_SMS: 1, has_SEND_SMS: 1, has_BIND_ACCESSIBILITY_SERVICE: 1"
+    },
+    {
+      "capability": "Call Forwarding",
+      "confidence": 60,
+      "status": "MEDIUM",
+      "evidence": "has_SEND_SMS: 1, has_BIND_ACCESSIBILITY_SERVICE: 1"
+    },
+    {
+      "capability": "SMS Exfiltration",
+      "confidence": 80,
+      "status": "HIGH",
+      "evidence": "has_READ_SMS: 1, has_SEND_SMS: 1, has_BIND_ACCESSIBILITY_SERVICE: 1"
+    }
+  ]
+}
